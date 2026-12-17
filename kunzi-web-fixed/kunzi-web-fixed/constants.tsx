@@ -6,6 +6,7 @@ import { Globe, Briefcase, TrendingUp, ShieldCheck, MapPin, BarChart3 } from 'lu
 export const NAV_ITEMS: NavItem[] = [
   { label: { en: 'Home', zh: '首页' }, href: '#home' },
   { label: { en: 'Services', zh: '服务项目' }, href: '#services' },
+  { label: { en: 'Track Record', zh: '成功案例' }, href: '#cases' },
   { label: { en: 'About Us', zh: '关于我们' }, href: '#about' },
   { label: { en: 'Insights', zh: '市场洞察' }, href: '#insights' },
   { label: { en: 'Contact', zh: '联系我们' }, href: '#contact' },

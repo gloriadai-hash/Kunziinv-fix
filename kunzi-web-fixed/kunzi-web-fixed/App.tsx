@@ -3,6 +3,7 @@ import React, { useState } from 'react';
 import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
 import { Services } from './components/Services';
+import { CaseStudies } from './components/CaseStudies';
 import { About } from './components/About';
 import { Contact } from './components/Contact';
 import { IntelligenceChat } from './components/IntelligenceChat';
@@ -74,6 +75,7 @@ const App: React.FC = () => {
       <main>
         <Hero lang={lang} />
         <Services lang={lang} />
+        <CaseStudies lang={lang} />
         
         {/* Insight Section */}
         <section id="insights" className="py-32 bg-white border-y border-slate-100">
@@ -197,6 +199,7 @@ const App: React.FC = () => {
               </h5>
               <ul className="space-y-4 text-sm text-slate-400">
                 <li><a href="#services" className="hover:text-indigo-400 transition-colors">{lang === 'en' ? 'Services' : '服务项目'}</a></li>
+                <li><a href="#cases" className="hover:text-indigo-400 transition-colors">{lang === 'en' ? 'Track Record' : '成功案例'}</a></li>
                 <li><a href="#about" className="hover:text-indigo-400 transition-colors">{lang === 'en' ? 'About Us' : '关于我们'}</a></li>
                 <li><a href="#insights" className="hover:text-indigo-400 transition-colors">{lang === 'en' ? 'Market Insights' : '市场洞察'}</a></li>
                 <li><a href="#contact" className="hover:text-indigo-400 transition-colors">{lang === 'en' ? 'Contact' : '联系我们'}</a></li>
